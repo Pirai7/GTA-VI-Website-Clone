@@ -1,0 +1,11 @@
+{
+  "name": "gta-6-website-clone",
+  "version": "1.0.0",
+  "description": "Grand Theft Auto VI website frontend clone",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}

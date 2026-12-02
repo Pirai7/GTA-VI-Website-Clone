@@ -1,0 +1,33 @@
+@property --caichf0{syntax:"<percentage>";inherits:false;initial-value:0%}
+@property --caichf1{syntax:"<percentage>";inherits:false;initial-value:70%}
+@keyframes caichf2{0%{opacity:0}to{opacity:1}}
+@keyframes caichf3{0%{opacity:0}to{opacity:1}}
+@keyframes caichf4{to{opacity:0}}
+@keyframes caichf5{0%{transform:translateY(0%)scale(1.1)}to{transform:translateY(10%)scale(1.1)}}
+@keyframes caichf6{0%{--caichf0:0%;--caichf1:70%}to{--caichf0:300%;--caichf1:-20%}}
+.caichf7{timeline-scope:--content-track;justify-content:flex-end;align-items:center;gap:var(--jhqn1x9);flex-direction:column;width:100vw;height:100lvh;min-height:40vw;display:flex;position:relative}
+.caichf8{width:100%;height:auto;max-height:100%;position:absolute;top:0;left:0;right:0;-webkit-mask-image:linear-gradient(#000 40%,55%,#0000 100%);mask-image:linear-gradient(#000 40%,55%,#0000 100%)}
+.caichf9{opacity:1;width:100%}
+.caichfc{object-fit:cover}
+.caichfd{view-timeline:--content-track;z-index:1;row-gap:var(--jhqn1xh);padding-bottom:var(--jhqn1x13);position:relative;left:0;right:0}
+.caichfe{height:var(--jhqn1x14);object-fit:contain;grid-column:3/span 8}
+.caichff{justify-content:center;align-items:center;gap:var(--jhqn1x8);flex-direction:column;grid-column:4/span 6;display:flex}
+.caichfg{text-align:center;quotes:none;color:var(--_1nfc5st7v)}
+.caichfh{text-align:center;color:var(--_1nfc5st2);background-image:radial-gradient(125% 225% at var(--caichf0) var(--caichf1), var(--_1nfc5st95) 0%, var(--_1nfc5st96) 100%);-webkit-text-fill-color:transparent;padding-bottom:var(--jhqn1x3);-webkit-background-clip:text;background-clip:text;animation:linear caichf6;animation-timeline:--content-track;animation-range:exit}
+.caichfi{color:var(--_1nfc5st81);text-align:center}
+.caichfj{z-index:5;will-change:transform, opacity;margin-top:var(--jhqn1xd);bottom:var(--jhqn1xn);position:absolute;filter:none!important;height:var(--jhqn1x6)!important;width:var(--jhqn1xf)!important}
+@media (min-width:0) and (max-width:767.98px) and (orientation:portrait){.caichf7{min-height:155vw}.caichfd{align-content:center;height:100%;padding-top:85vw}}
+@media (min-width:0) and (max-width:767.98px) and (orientation:landscape){.caichf7{min-height:60vw}}
+@media (min-width:768px) and (max-width:1023.98px){.caichfh{font-size:var(--jhqn1xm)}}
+@media (min-width:768px) and (orientation:portrait){.caichf7{min-height:120vw}.caichff{gap:var(--jhqn1xd);grid-column:2/span 10}.caichfh{font-size:var(--jhqn1xt)}.caichfi{font-size:var(--jhqn1xf)}}
+@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){.caichf7{animation:linear forwards caichf4;animation-timeline:view();animation-range:exit 50%}.caichfc{opacity:0;animation:2s cubic-bezier(.55,.055,.675,.19) forwards caichf3,linear both caichf5;animation-timeline:auto,view();animation-range:normal,exit}}}
+@media (max-aspect-ratio:1.25){.caichf8{-webkit-mask-image:linear-gradient(#000 60%,70%,#0000 100%);mask-image:linear-gradient(#000 60%,70%,#0000 100%)}}
+@media (min-width:768px){.caichf9{-webkit-mask-image:linear-gradient(320deg,#000 80%,#000000b3 90%,#00000080 100%);mask-image:linear-gradient(320deg,#000 80%,#000000b3 90%,#00000080 100%)}}
+@supports (animation-timeline:--content-track){.caichfb{z-index:-1}}
+@media (min-width:0) and (max-width:767.98px) and (orientation:portrait) and (max-aspect-ratio:.5){.caichfd{padding-top:100vw}}
+@media (min-width:768px) and (max-aspect-ratio:1.25){.caichfd{align-content:center;height:100%;padding-top:56vw}}
+@media (min-width:768px) and (max-aspect-ratio:1){.caichfd{padding-top:90vw}}
+@media (min-aspect-ratio:2.25){.caichfj{margin-top:var(--jhqn1x9)}}
+@media (min-width:0) and (max-width:767.98px){.caichfe{height:var(--jhqn1xx);grid-column:1/-1}.caichff{gap:var(--jhqn1x6);grid-column:1/-1}.caichfg{font-size:var(--jhqn1xb);letter-spacing:-.0075em}.caichfh{font-size:var(--jhqn1xh);letter-spacing:-.01em}.caichfi{font-size:var(--jhqn1x9);letter-spacing:-.015em;line-height:1.4}.caichfj{margin-top:var(--jhqn1x9)}}
+@media (prefers-reduced-motion:no-preference){.caichfd{opacity:0;animation-name:caichf2;animation-duration:.5s;animation-timing-function:cubic-bezier(.55,.085,.68,.53);animation-delay:2s;animation-fill-mode:forwards}.caichfj{opacity:0;animation-name:caichf2;animation-duration:.5s;animation-timing-function:cubic-bezier(.55,.085,.68,.53);animation-delay:2.2s;animation-fill-mode:forwards}}
+/*# sourceMappingURL=0_zodgy3xl5tv.css.map*/

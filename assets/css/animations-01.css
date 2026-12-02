@@ -1,0 +1,39 @@
+@property --_1bkvte0{syntax:"<color>";inherits:true;initial-value:#2b4769}
+@property --_1bkvte1{syntax:"<color>";inherits:true;initial-value:#273c5cd9}
+@property --_1bkvte2{syntax:"<color>";inherits:true;initial-value:#273c5cd9}
+@property --_1bkvte3{syntax:"<color>";inherits:true;initial-value:#beabd1}
+@property --_1bkvte4{syntax:"<color>";inherits:true;initial-value:#88c}
+@property --_1bkvte5{syntax:"<color>";inherits:true;initial-value:#5f6899}
+@keyframes _1bkvte6{0%{--_1bkvte0:#2b4769;--_1bkvte1:#273c5cd9;--_1bkvte2:#0000;--_1bkvte3:#beabd1;--_1bkvte4:#88c;--_1bkvte5:#5f6899}50%{--_1bkvte0:#583660;--_1bkvte1:#4b2f54d9;--_1bkvte2:#0000;--_1bkvte3:#ffbab5;--_1bkvte4:#c186c1;--_1bkvte5:#7d6db1}to{--_1bkvte0:#583660;--_1bkvte1:#4b2f54d9;--_1bkvte2:#ffbd70b3;--_1bkvte3:#ffc596;--_1bkvte4:#f8998f;--_1bkvte5:#cf77bc}}
+._1bkvte7{all:unset;width:100vw;height:var(--promo-banner-height);isolation:isolate;color:var(--_1bkvte0);background-position:50%;background-size:cover;background:radial-gradient(circle at 50% 50%, var(--_1bkvte3) 0%, var(--_1bkvte4) 50%, var(--_1bkvte5) 100%);animation-name:_1bkvte6;animation-duration:12s;animation-timing-function:linear;animation-iteration-count:infinite;animation-direction:alternate;animation-delay:4s;display:block;position:fixed;top:0;left:0;right:0;transform:translateY(0%)}
+._1bkvte8{z-index:var(--_19z1c6d3);will-change:transform, opacity;transform:translateY(calc((-1 * var(--promo-banner-height)) + var(--_1qwkqln1)))}
+._1bkvte9{z-index:var(--_19z1c6dc);transition:transform .3s ease-in-out .15s}
+body[data-show-more-content] ._1bkvte9{transform:translateY(calc(-100% - var(--promo-banner-height)))}
+._1bkvtea{font:inherit;outline:inherit;gap:var(--foundry-global-spacing-dimensions-600-552f3071);width:100%;height:100%;color:inherit;outline-offset:-4px;background:0 0;border:none;outline:4px solid #0000;grid-template:"palmL content palmR"100%/1fr auto 1fr;padding:0;text-decoration:none;display:grid}
+._1bkvtea:before{content:"";opacity:0;transition:opacity .5s ease-in-out;display:block;position:absolute;inset:0}
+._1bkvtea[href]:hover:before{opacity:.5}
+._1bkvtea[href]:active:before{opacity:0}
+._1bkvtea[href]:focus-visible{outline-color:var(--_1nfc5st2)}
+._1bkvtea[href]{cursor:pointer}
+._1bkvtea:is(button):hover:before{opacity:.5}
+._1bkvtea:is(button):active:before{opacity:0}
+._1bkvtea:is(button):focus-visible{outline-color:var(--_1nfc5st2)}
+._1bkvtea:is(button){cursor:pointer}
+._1bkvteb{z-index:-1;background-color:var(--_1bkvte1);width:100%;height:100%;box-shadow:0 0 50px 0 var(--_1bkvte2) inset;-webkit-mask-size:cover;mask-size:cover;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
+._1bkvtec{-webkit-mask-position:100%;mask-position:100%}
+._1bkvted{-webkit-mask-position:0;mask-position:0}
+._1bkvtee{width:auto;height:var(--foundry-global-spacing-dimensions-300-8149e8c1);flex-shrink:0}
+._1bkvtef{justify-content:center;align-items:center;column-gap:var(--foundry-global-spacing-dimensions-200-2fbf5420);will-change:transform, scale;grid-area:content;height:100%;transition:scale .5s ease-in-out;display:flex;transform:translate(0,0)}
+._1bkvtea[href]:hover ._1bkvtef{scale:1.01}
+._1bkvtea[href]:active ._1bkvtef{scale:.99}
+._1bkvtea:is(button):hover ._1bkvtef{scale:1.01}
+._1bkvtea:is(button):active ._1bkvtef{scale:.99}
+._1bkvteh{opacity:0;visibility:hidden}
+._1bkvtek{-webkit-user-select:none;user-select:none;letter-spacing:.15em;text-transform:uppercase;line-height:110%;font-size:var(--foundry-global-spacing-dimensions-175-6d1e42fb);font-weight:700}
+._1bkvtel{text-align:left}
+._1bkvtem{text-align:center}
+._1bkvten{margin-left:var(--foundry-global-spacing-dimensions-100-97e13da9)}
+@media (min-width:0) and (max-width:767.98px){._1bkvtea{gap:var(--foundry-global-spacing-dimensions-200-2fbf5420)}._1bkvtef{column-gap:var(--foundry-global-spacing-dimensions-125-ef032ca7);max-width:65vw}._1bkvtej:lang(de),._1bkvtej:lang(es-MX),._1bkvtej:lang(ko),._1bkvtej:lang(it),._1bkvtej:lang(pl),._1bkvtej:lang(pt){max-width:85vw}._1bkvtej:lang(fr){max-width:90vw}._1bkvtek{letter-spacing:.1em;font-size:var(--foundry-global-spacing-dimensions-150-ea1fb93c);flex-direction:column;gap:2px;display:flex}._1bkvten{margin-left:0}}
+@media (min-width:1920px){._1bkvtea{grid-template-columns:1fr 1.5fr 1fr}}
+@media (min-width:0) and (max-width:767.98px) and (orientation:landscape){._1bkvtee{font-size:var(--foundry-global-spacing-dimensions-250-1db78665)}._1bkvtek{font-size:var(--foundry-global-spacing-dimensions-125-ef032ca7)}}
+/*# sourceMappingURL=0m.qo_v~e2n2..css.map*/

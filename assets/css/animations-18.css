@@ -1,0 +1,21 @@
+@keyframes fbeard2{0%{opacity:0}to{opacity:1}}
+@keyframes fbeard3{0%{opacity:1}to{opacity:0}}
+@keyframes fbeard4{0%{top:100%}to{top:var(--fbeard0)}}
+.fbeard5{background:var(--_1nfc5st8d);z-index:var(--_19z1c6d5);position:fixed;inset:0}
+[data-state=open].fbeard5{animation-timing-function:var(--_16b6yl70);animation-duration:var(--_16b6yl72);animation-name:fbeard2}
+[data-state=closed].fbeard5{animation-timing-function:var(--_16b6yl71);animation-duration:var(--_16b6yl73);animation-name:fbeard3}
+.fbeard6{height:100%}
+.fbeard7{top:var(--fbeard0);left:var(--fbeard1);right:var(--fbeard1);height:calc(100dvh - var(--fbeard0));border-top-left-radius:var(--foundry-global-border-radius-150-ca109bc3);border-top-right-radius:var(--foundry-global-border-radius-150-ca109bc3);z-index:var(--_19z1c6d6);outline:none;margin:0 auto;position:fixed;bottom:0}
+.fbeard7:after{height:auto!important}
+[data-state=open].fbeard7{animation-timing-function:var(--_16b6yl70);animation-duration:var(--_16b6yl72);animation-name:fbeard4}
+[data-state=closed].fbeard7{animation-timing-function:var(--_16b6yl71);animation-duration:var(--_16b6yl73);animation-name:fbeard3}
+.fbeard8{max-width:var(--jhqn1x1)}
+.fbeard9{border-top-left-radius:0;border-top-right-radius:0;--fbeard1:0!important;--fbeard0:0!important}
+.fbearda{background:var(--_1nfc5st7u)}
+.fbearde{top:var(--_1u9hg1i0);right:var(--_1u9hg1i0);z-index:var(--_19z1c6d6);pointer-events:initial;opacity:0;animation-fill-mode:forwards;position:fixed}
+[data-state=open] .fbearde{animation-timing-function:var(--_16b6yl70);animation-duration:var(--_16b6yl72);animation-name:fbeard2}
+[data-state=closed] .fbearde{opacity:0;animation-timing-function:var(--_16b6yl71);animation-duration:var(--_16b6yl73);animation-name:fbeard3}
+@media (min-width:0) and (max-width:767.98px){.fbeard7{--fbeard1:0px;--fbeard0:var(--jhqn1xz)}}
+@media (min-width:0) and (max-width:767.98px) and (orientation:landscape){.fbeard7{--fbeard1:var(--jhqn1xv);--fbeard0:var(--jhqn1xd)}}
+@media (min-width:768px){.fbeard7{--fbeard1:var(--_1uw8doi2);--fbeard0:var(--_1u9hg1i0)}}
+/*# sourceMappingURL=13a26zs5lb64t.css.map*/
